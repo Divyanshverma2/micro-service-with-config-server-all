@@ -1,0 +1,34 @@
+{
+	"info": {
+		"_postman_id": "fe976999-aebd-4ee5-9482-2c2a4b8e9d07",
+		"name": "cloud-api-gateway-mc",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49931274",
+		"_collection_link": "https://vermadv9936-2434121.postman.co/workspace/Divyansh-Verma's-Workspace~ad62641b-1754-4c52-8f8a-4e6b01333cc6/collection/49931274-fe976999-aebd-4ee5-9482-2c2a4b8e9d07?action=share&source=collection_link&creator=49931274"
+	},
+	"item": [
+		{
+			"name": "http://localhost:8080/library/all",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/library/all",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"library",
+						"all"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

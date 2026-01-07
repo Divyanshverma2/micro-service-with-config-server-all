@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: eureka-server-micro
+
+  config:
+    import: configserver:http://localhost:8850
+
